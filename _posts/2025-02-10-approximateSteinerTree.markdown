@@ -2,7 +2,8 @@
 layout: post
 title:  近似斯坦纳树
 date:   2025-01-15 15:30:00 +0300
-tags:   ComputerGraphics
+tags: [algorithms]
+order: 2
 description:  斯坦纳树
 ---
 
@@ -22,7 +23,7 @@ description:  斯坦纳树
 
 将三个村庄用总长为极小的道路连接起来。从数学上说，就是在平面内给定三个点 A、B、C 找出平面内第四个点 P，使得和数 a+b+c 为最短，这里 a、b、c 分别表示从 P 到 A、B、C 的距离。     
 
-答案：如果三角形 $\textit{ABC}$ 的每个内角都小于 $120^{\circ}$，那么 P 就是使边 $\textit{AB}$、$\textit{BC}$、$\textit{AC}$ 对该点所张的角都是 $120^{\circ}$ 的点。如果三角形 $\textit{ABC}$ 的有一个角，例如 C 角，大于或等于 $120^{\circ}$，那么点 P 与顶点 C 重合。
+答案：如果三角形 $$\textit{ABC}$$ 的每个内角都小于 $$120^{\circ}$$，那么 P 就是使边 $$\textit{AB}$$、$$\textit{BC}$$、$$\textit{AC}$$ 对该点所张的角都是 $$120^{\circ}$$ 的点。如果三角形 $$\textit{ABC}$$ 的有一个角，例如 C 角，大于或等于 $$120^{\circ}$$，那么点 P 与顶点 C 重合。
 
 # [近似斯坦纳树](#近似斯坦纳树)
 

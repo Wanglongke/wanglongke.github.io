@@ -1,0 +1,29 @@
+<section class="knowledge-map" id="sections">
+  <div class="container">
+    <div class="knowledge-map__head">
+      <h4 class="lates-title">Knowledge Map · 知识分区</h4>
+      <p class="knowledge-map__intro">按主题整理全部 {{ site.posts.size }} 篇笔记，点击卡片进入对应分区。</p>
+    </div>
+
+    <div class="row">
+      {% assign sections = site.data.tags | sort: "order" %}
+      {% for section in sections %}
+        {% assign section_posts = site.posts | where_exp: "post", "post.tags contains section.slug" | sort: "order" %}
+        <div class="col col-4 col-t-6 col-m-12">
+          <a class="tag-card" href="{{ site.baseurl }}{{ section.permalink }}">
+            <span class="tag-card__index">{% if forloop.index < 10 %}0{% endif %}{{ forloop.index }}</span>
+            <h3 class="tag-card__title">{{ section.title | escape }}</h3>
+            <p class="tag-card__description">{{ section.description | escape }}</p>
+            <span class="tag-card__count">{{ section_posts.size }} 篇文章</span>
+            <ul class="tag-card__posts">
+              {% for post in section_posts limit: 3 %}
+                <li>{{ post.title | escape }}</li>
+              {% endfor %}
+            </ul>
+            <span class="tag-card__more">查看分区 <i class="ion ion-ios-arrow-forward"></i></span>
+          </a>
+        </div>
+      {% endfor %}
+    </div>
+  </div>
+</section>

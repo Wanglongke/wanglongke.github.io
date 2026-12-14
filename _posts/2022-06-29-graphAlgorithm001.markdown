@@ -1,7 +1,8 @@
 ---
-lauout: post
+layout: post
 title:  经典图算法-Prim算法
-tags:   ComputerGraphics
+tags: [algorithms]
+order: 1
 description: 最小生成树
 ---
 

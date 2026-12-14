@@ -1,0 +1,137 @@
+.knowledge-map {
+  padding: 10px 0 20px;
+
+  .lates-title {
+    margin-bottom: 18px;
+  }
+
+  .row {
+    align-items: stretch;
+  }
+
+  .col {
+    min-width: 0;
+    margin-bottom: 40px;
+  }
+}
+
+.knowledge-map__intro {
+  max-width: 660px;
+  margin: 0 auto 50px;
+  font-size: 15px;
+  line-height: 26px;
+  text-align: center;
+  color: #7d838c;
+}
+
+.tag-card {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  height: 100%;
+  padding: 30px 28px 26px;
+  color: $dark;
+  background: $white;
+  border: 1px solid $light-gray;
+  border-radius: $global-radius;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+  transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+
+  &:hover {
+    transform: translateY(-3px);
+    border-color: $brand-color;
+    box-shadow: 0 10px 28px rgba(0, 0, 0, 0.08);
+
+    .tag-card__more {
+      color: $brand-color;
+    }
+  }
+
+  .tag-card__index {
+    display: block;
+    margin-bottom: 10px;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    color: $brand-color;
+  }
+
+  .tag-card__title {
+    margin: 0 0 10px;
+    font-size: 22px;
+    line-height: 1.35;
+  }
+
+  .tag-card__description {
+    flex: 1;
+    margin: 0 0 16px;
+    font-size: 14px;
+    line-height: 24px;
+    color: #7d838c;
+  }
+
+  .tag-card__count {
+    display: block;
+    font-size: 12px;
+    letter-spacing: 0.5px;
+    color: $gray;
+  }
+
+  .tag-card__posts {
+    min-width: 0;
+    padding: 12px 0 0;
+    margin: 14px 0 18px;
+    list-style: none;
+    border-top: 1px solid $light-gray;
+
+    li {
+      max-width: 100%;
+      padding: 4px 0;
+      overflow: hidden;
+      font-size: 13px;
+      line-height: 22px;
+      color: #565d66;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+
+      &:before {
+        content: "·";
+        margin-right: 6px;
+        color: $brand-color;
+      }
+    }
+  }
+
+  .tag-card__more {
+    margin-top: auto;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: $gray;
+    transition: color 0.3s ease;
+
+    i {
+      margin-left: 4px;
+      font-size: 12px;
+    }
+  }
+}
+
+@media only screen and (max-width: $tablet) {
+  .tag-card {
+    padding: 26px 22px 22px;
+
+    .tag-card__title {
+      font-size: 20px;
+    }
+  }
+}
+
+@media only screen and (max-width: $mobile) {
+  .knowledge-map__intro {
+    margin-bottom: 35px;
+    font-size: 14px;
+    line-height: 24px;
+  }
+}

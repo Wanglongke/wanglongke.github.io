@@ -6,7 +6,7 @@
     <div class="article__wrapper">
 
         {% if post.image %}
-          <a href="{{post.url | prepend: site.baseurl}}" class="article__image" style="background-image: url({{site.baseurl}}/images/{{post.image}})">
+          <a href="{{post.url | prepend: site.baseurl}}" class="article__image" aria-label="{{ post.title | escape }}" style="background-image: url({{site.baseurl}}/images/{{post.image}})">
           </a>
         {% else %}
           {% assign without-image = 'article-without-image' %}
@@ -17,18 +17,22 @@
           {% if post.tags.size >= 1 %}
             <div class="article-tags__box">
               {% for tag in post.tags %}
-                <a href="{{ site.baseurl }}/tag/{{ tag }}" class="article__tag">{{ tag }}</a>
+                {% assign tag_section = site.data.tags | where: "slug", tag | first %}
+                {% if tag_section %}
+                  <a href="{{ site.baseurl }}{{ tag_section.permalink }}" class="article__tag">{{ tag_section.title | escape }}</a>
+                {% else %}
+                  <span class="article__tag">{{ tag }}</span>
+                {% endif %}
               {% endfor %}
             </div>
-          {% else %}
           {% endif %}
           </div>
       
           <h2 class="article__title">
-            <a href="{{ post.url | prepend: site.baseurl }}">{{post.title}}</a>
+            <a href="{{ post.url | prepend: site.baseurl }}">{{post.title | escape}}</a>
           </h2>
       
-          <p class="article__excerpt">{% if post.description %}{{ post.description}}{% else %}{{ post.content | strip_html | truncate: 35 }}{% endif %}</p>
+          <p class="article__excerpt">{% if post.description %}{{ post.description | escape }}{% else %}{{ post.content | strip_html | strip_newlines | truncate: 90 }}{% endif %}</p>
           
           <div class="article__footer">
             <div class="article__meta">

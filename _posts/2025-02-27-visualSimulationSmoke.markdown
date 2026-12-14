@@ -2,7 +2,8 @@
 layout: post
 title:  烟雾仿真
 date:   2025-02-27 15:30:00 +0300
-tags:   ComputerGraphics
+tags: [computer-graphics]
+order: 2
 description:  流体仿真
 ---
 

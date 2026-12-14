@@ -2,7 +2,8 @@
 layout: post
 title:  泊松图像编辑
 date:   2025-01-15 15:30:00 +0300
-tags:   ComputerVision
+tags: [computer-vision]
+order: 1
 description:  泊松方程
 ---
 
@@ -16,28 +17,28 @@ description:  泊松方程
 
 ![]({{ site.baseurl }}/images/poissionImageEdit-001.png)
 
-$S$ 是 $\mathbb{R}^2$ 上的封闭子集，就是图像空间。     
-$\Omega$ 是 $S$ 上的一个封闭区域，其边界为 $\partial \Omega$.     
+$$S$$ 是 $$\mathbb{R}^2$$ 上的封闭子集，就是图像空间。     
+$$\Omega$$ 是 $$S$$ 上的一个封闭区域，其边界为 $$\partial \Omega$$.     
 
-$f^{\star}$ 是$S-\Omega$ 上的已知数值函数。   
+$$f^{\star}$$ 是$$S-\Omega$$ 上的已知数值函数。   
 
-$f$ 是 $\Omega$ 上的未知数值函数。    
+$$f$$ 是 $$\Omega$$ 上的未知数值函数。    
 
-$\mathbf{v}$ 是 $\Omega$ 上的向量场。  
+$$\mathbf{v}$$ 是 $$\Omega$$ 上的向量场。  
 
 最简单的插值就是"membrane"插值，其是下面问题的解：   
 
 $$\min_{f} \int\int_{\Omega}\lvert\nabla f\rvert^{2} \ \mathrm{with} \ f\lvert_{\partial \Omega} = f^{\star}\lvert_{\partial \Omega} \quad (1)$$
 
-其中 $\nabla .=[\frac{\partial .}{\partial x}, \frac{\partial .}{\partial y}]$ 表示梯度。      
+其中 $$\nabla .=[\frac{\partial .}{\partial x}, \frac{\partial .}{\partial y}]$$ 表示梯度。      
 
 其Euler-Lagrange方程的形式如下:   
 
 $$\Delta f=0 \ \mathrm{over} \ \Omega \ \mathrm{with} \ f|_{\partial \Omega}=f^{\star}|_{\partial \Omega} \quad (2)$$
 
-其中 $\Delta .=[\frac{\partial^{2} .}{\partial x^{2}}, \frac{\partial^{2} .}{\partial y^{2}}]$ 表示Laplacian运算。          
+其中 $$\Delta .=[\frac{\partial^{2} .}{\partial x^{2}}, \frac{\partial^{2} .}{\partial y^{2}}]$$ 表示Laplacian运算。          
 
-引导向量场 $\mathbf{v}$ 的使用将公式(1)的问题扩展为下面问题:      
+引导向量场 $$\mathbf{v}$$ 的使用将公式(1)的问题扩展为下面问题:      
 
 $$\min_{f}\int\int_{\Omega} |\nabla f-\mathbf{v}|^{2} \ \mathrm{with} \ f|_{\partial \Omega}=f^{*}|_{\partial \Omega} \quad (3)$$    
 
@@ -45,19 +46,19 @@ $$\min_{f}\int\int_{\Omega} |\nabla f-\mathbf{v}|^{2} \ \mathrm{with} \ f|_{\par
 
 $$\Delta f = \mathrm{div} \mathbf{v} \ \mathrm{over} \ \Omega , \ \mathrm{with} \ f|_{\partial \Omega}= f^{*}|_{\partial \Omega} \quad (4)$$
 
-其中 $\mathrm{div} \mathbf{v}=\frac{\partial u}{\partial x} + \frac{\partial v}{\partial y}$ 是向量场 $\mathbf{v}=(u,v)$的散度。     
+其中 $$\mathrm{div} \mathbf{v}=\frac{\partial u}{\partial x} + \frac{\partial v}{\partial y}$$ 是向量场 $$\mathbf{v}=(u,v)$$的散度。     
 
 对于彩色图像的三个通道可以使用公式(4)独立求解。    
 
-当向量场 $\mathbf{v}$ 为某种数值场的梯度，则问题(4)可以被简化为以下形式:    
+当向量场 $$\mathbf{v}$$ 为某种数值场的梯度，则问题(4)可以被简化为以下形式:    
 
 $$\Delta \tilde{f}=0 \ \mathrm{over} \ \Omega, \ \tilde{f}|_{\partial \Omega}=(f^{\star}-g)|_{\partial \Omega} \quad (5)$$   
 
-其中 $f=g+\tilde{f}$.    
+其中 $$f=g+\tilde{f}$$.    
 
 # [离散化泊松求解](#离散化泊松求解)
 
-对于 $S$ 上的任一像素 $p$ 其四邻域(上下左右)表示为 $N_{p}$ 其邻域对表示为 $<p,q>,\ q\in N_{p}$ . 区域 $\Omega$ 的边界表示为 $\partial \Omega = \{p \in S \backslash \Omega : N_{p} \cap \Omega \ne \emptyset \}$ . 用 $f_{p}$ 表示 $f$ 位于 $p$ 处的值。    
+对于 $$S$$ 上的任一像素 $$p$$ 其四邻域(上下左右)表示为 $$N_{p}$$ 其邻域对表示为 $$<p,q>,\ q\in N_{p}$$ . 区域 $$\Omega$$ 的边界表示为 $$\partial \Omega = \{p \in S \backslash \Omega : N_{p} \cap \Omega \ne \emptyset \}$$ . 用 $$f_{p}$$ 表示 $$f$$ 位于 $$p$$ 处的值。    
 
 问题点的离散形式如下：
 
@@ -71,7 +72,7 @@ $$v_{pq}=\mathbf{v}(\frac{p+q}{2}) \cdot \vec{pq}$$
 
 $$\mathrm{for} \ \mathrm{all} \ p\in\Omega ,\ |N_{p}|f_{p}-\sum_{q\in N_{p}\cap\Omega} f_{q} = |N_{p}|f_{p}-\sum_{q\in N_{p}\cap\partial\Omega} f^{\star}_{q} + \sum_{q\in N_{p}}v_{pq}   \quad (7)$$
 
-其中$|N_{p}|$表示其邻域个数。当位于图像边界时，其会小于4; 位于图像内部时，其会等于4.      
+其中$$|N_{p}|$$表示其邻域个数。当位于图像边界时，其会小于4; 位于图像内部时，其会等于4.      
 
 为了方便理解，这里将公式(7)最后一项展开：   
 
@@ -90,7 +91,7 @@ $$\sum_{q\in N_{p}}v_{pq} = \mathbf{v}(\frac{p+q_{0}}{2})*\vec{pq_{0}} +
 
 # [无缝克隆](#无缝克隆)
 
-对于向量场 $\mathbf{v}$ 的选择，简单的可以使用图像梯度，即:  
+对于向量场 $$\mathbf{v}$$ 的选择，简单的可以使用图像梯度，即:  
 
 $$\mathbf{v} = \nabla g  \quad (9)$$
 
@@ -116,7 +117,7 @@ $$v_{pq} = \left \{ \begin{array}{ll} f^{\star}_{p} -f^{\star}_{q} & \textrm{if}
 
 $$\mathrm{for} \ \mathrm{all} \ \mathbf{x}\in\Omega, \ \mathbf{v}(\mathbf{x}) = M(\mathbf{x})\nabla f^{\star}(\mathbf{x})  \quad (14)$$
 
-其中 $M$ 时一个二元mask, 为了保留兴趣区域，当用边缘检测作为 $M$ 时，公式(7)中的 $v_{pq}$ 就是下面形式： 
+其中 $$M$$ 时一个二元mask, 为了保留兴趣区域，当用边缘检测作为 $$M$$ 时，公式(7)中的 $$v_{pq}$$ 就是下面形式： 
 
 $$v_{pq}=\left \{ \begin{array}{ll} f_{p}-f{q} & \textrm{if an edge lies between p and q} \\ 0 & \textrm{otherwise} \end{array}\right.  \quad (15)$$   
 
@@ -129,8 +130,8 @@ $$v_{pq}=\left \{ \begin{array}{ll} f_{p}-f{q} & \textrm{if an edge lies between
 
 $$\mathbf{v}= \mathbf{\alpha}^{\beta} |\nabla f^{\star}|^{-\beta}\nabla f^{\star}  \quad (16)$$
 
-其中 $\mathbf{\alpha}$ 是 $\Omega$ 上 $f^{\star}$ 的平均梯度场的0.2倍。      
-其中 $\beta=0.2$    
+其中 $$\mathbf{\alpha}$$ 是 $$\Omega$$ 上 $$f^{\star}$$ 的平均梯度场的0.2倍。      
+其中 $$\beta=0.2$$    
 
 
 效果如下图：    
@@ -138,9 +139,9 @@ $$\mathbf{v}= \mathbf{\alpha}^{\beta} |\nabla f^{\star}|^{-\beta}\nabla f^{\star
 
 ## [局部色彩调整](#局部色彩调整)
 
-1. 原始彩色图像 $g$ .    
-2. 目标图像 $f^{\star}$ 是从 $g$ 获取对比度信息.    
-3. 选择区域 $\Omega$ 包含目标物体。    
+1. 原始彩色图像 $$g$$ .    
+2. 目标图像 $$f^{\star}$$ 是从 $$g$$ 获取对比度信息.    
+3. 选择区域 $$\Omega$$ 包含目标物体。    
 4. 公式(10)求解。   
 
 （这段不是很明确，再想想）
@@ -153,7 +154,7 @@ $$\mathbf{v}= \mathbf{\alpha}^{\beta} |\nabla f^{\star}|^{-\beta}\nabla f^{\star
 
 $$f^{\star}_{north}=f^{\star}_{south}=0.5(g_{north}+g_{south})$$
 
-这里 $g$ 就是原始图像。
+这里 $$g$$ 就是原始图像。
 
 ![]({{ site.baseurl }}/images/poissionImageEdit-006.png)
 

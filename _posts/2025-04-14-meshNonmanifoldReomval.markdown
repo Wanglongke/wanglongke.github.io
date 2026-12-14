@@ -2,7 +2,8 @@
 layout: post
 title:  三角网非流形移除
 date:   2025-02-27 15:30:00 +0300
-tags:   ComputerGraphics
+tags: [computer-graphics]
+order: 5
 description:  mesh处理
 ---
 

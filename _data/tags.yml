@@ -1,0 +1,56 @@
+# 博客的固定分区（主题）。每个分区对应 _pages 下的一个 tagPage-*.markdown，
+# 文章通过 front matter 里的 tags: [slug] 归入这里，order 表示该分区内的阅读顺序。
+# 新增分区时：在这里加一项，并在 _pages 下新增同 slug、同 permalink 的页面。
+- slug: parallel-programming
+  title: 并行与分布式计算
+  description: OpenMP、AVX、MPI 与分布式图处理：从共享内存、向量化到消息传递的并行程序设计笔记。
+  permalink: /tag/ParallelProgramming/
+  order: 1
+
+- slug: arbitrary-precision
+  title: 高精度计算
+  description: 从 IEEE 754 到二进制科学计数，一步步实现任意精度浮点数的表示与运算。
+  permalink: /tag/ArbitraryPrecisionArthmetic/
+  order: 2
+
+- slug: cpp
+  title: C++ 与设计模式
+  description: C++ 模板、STL、异步编程，以及单例、CRTP 等设计模式的使用与实现。
+  permalink: /tag/CPP/
+  order: 3
+
+- slug: computer-graphics
+  title: 计算机图形学与仿真
+  description: 流体与烟雾仿真、网格处理、Laplace 变形、实时着色器与多视几何。
+  permalink: /tag/ComputerGraphics/
+  order: 4
+
+- slug: computational-geometry
+  title: 计算几何与数字几何
+  description: 三角形重心坐标、面积与内角计算、点云配准，以及字体中的参数曲线。
+  permalink: /tag/ComputationalGeometry/
+  order: 5
+
+- slug: mathematics
+  title: 数学与几何变换
+  description: 牛顿迭代、分式线性变换与球极投影背后的数学原理。
+  permalink: /tag/Mathematics/
+  order: 6
+
+- slug: algorithms
+  title: 算法与编码
+  description: 最小生成树、近似斯坦纳树，以及 Base64 编解码的原理与实现。
+  permalink: /tag/Algorithms/
+  order: 7
+
+- slug: computer-vision
+  title: 计算机视觉
+  description: 泊松方程在图像编辑中的应用与实现。
+  permalink: /tag/ComputerVision/
+  order: 8
+
+- slug: engineering
+  title: 工程与工具
+  description: 本地 HTTP 服务的搭建、运行与日常开发工具记录。
+  permalink: /tag/Engineering/
+  order: 9

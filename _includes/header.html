@@ -6,23 +6,28 @@
 
         <div class="logo">
           <a class="logo__link" href="{{site.baseurl}}/">
-            <img class="logo__image" src="{{ site.baseurl }}/images/{{ site.data.settings.logo }}" alt="{{ site.data.settings.title }}">
+            <img class="logo__image" src="{{ site.baseurl }}/images/{{ site.data.settings.logo }}" alt="{{ site.data.settings.title | escape }}">
           </a>
         </div>
-        
 
-        <nav class="main-nav">
+        <nav class="main-nav" aria-label="主导航">
 
           <div class="main-nav__box">
             <div class="nav-icon__close">
               <i class="ion ion-ios-close-circle-outline"></i>
             </div>
 
-            <div class="nav__title">Menu</div>
+            <div class="nav__title">菜单</div>
 
             <ul class="nav__list list-reset">
               <li class="nav__item">
-                <a href="{{site.baseurl}}/" class="nav__link">Pea&Pig</a>
+                <a href="{{site.baseurl}}/" class="nav__link">首页</a>
+              </li>
+              <li class="nav__item">
+                <a href="{{site.baseurl}}/#sections" class="nav__link">主题</a>
+              </li>
+              <li class="nav__item">
+                <a href="{{site.baseurl}}/about/" class="nav__link">关于</a>
               </li>
             </ul>
 
@@ -30,8 +35,8 @@
         </nav>
 
         <div class="nav-buttons">
-          <i class="nav__icon nav__icon-menu ion ion-md-menu" aria-label="Menu Icon"></i>
-          <i class="nav__icon nav__icon-search ion ion-md-search" aria-label="Search Icon"></i>
+          <i class="nav__icon nav__icon-menu ion ion-md-menu" aria-label="打开菜单"></i>
+          <i class="nav__icon nav__icon-search ion ion-md-search" aria-label="搜索"></i>
         </div>
 
         <div class="header__overlay"></div>

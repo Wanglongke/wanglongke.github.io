@@ -2,13 +2,14 @@
 layout: post
 title:  三角形重心坐标系
 date:   2024-07-26 15:30:00 +0300
-tags:   PrimitiveGeometry
+tags: [computational-geometry]
+order: 1
 description:  简单几何
 ---
 
 
 # [重心坐标系](#重心坐标系)
-三角形的三个顶点$A,B,C$唯一的确定了一个空间中的平面，平面法向：   
+三角形的三个顶点$$A,B,C$$唯一的确定了一个空间中的平面，平面法向：   
 
 $$n=(B-A) \times (C-A)=b \times c$$
 
@@ -26,7 +27,7 @@ $$\alpha = 1 - \beta - \gamma$$
 
 ![]({{ site.baseurl }}/images/triangleBcoords-001.jpg)  
 
-当点$q$位于三角形内部时:
+当点$$q$$位于三角形内部时:
 
 $$\beta \ge 0$$ 
 $$\gamma \ge 0$$ 
@@ -34,7 +35,7 @@ $$\alpha = 1- \beta-\gamma \ge 0$$
 
 # [重心坐标求解](#重心坐标求解)
 
-对任意一点$q$其可表示为：
+对任意一点$$q$$其可表示为：
 
 $$q = A + \beta \cdot b + \gamma \cdot c$$
 
@@ -50,7 +51,7 @@ $$ a = q - A $$
 
 $$a = \beta \cdot b + \gamma \cdot c$$
 
-等式两侧同时乘$b,c$则：
+等式两侧同时乘$$b,c$$则：
 
 $$a \cdot b = \beta \cdot b \cdot b + \gamma \cdot c \cdot b  \quad (1)$$    
    

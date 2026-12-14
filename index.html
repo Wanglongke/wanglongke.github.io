@@ -3,6 +3,10 @@ layout: default
 ---
 {% include hero.html %}
 
+{% if paginator.page == 1 %}
+  {% include tag-sections.html %}
+{% endif %}
+
 <div class="container">
 	<div class="row">
 		<div class="col col-12 col-t-12 col-m-12 last-item">

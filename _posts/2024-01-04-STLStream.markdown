@@ -2,7 +2,8 @@
 layout: post
 title:  STL-Stream
 date:   2024-01-04 15:30:00 +0300
-tags:   cpp
+tags: [cpp]
+order: 2
 description:  cpp标准模板库的IO流
 ---
 

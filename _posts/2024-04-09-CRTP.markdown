@@ -2,7 +2,8 @@
 layout: post
 title:  奇异递归模式-CRTP
 date:   2024-04-09 15:30:00 +0300
-tags:   设计模式
+tags: [cpp]
+order: 5
 description:  cpp奇异递归模式
 ---
 

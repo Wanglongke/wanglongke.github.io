@@ -2,7 +2,8 @@
 layout: post
 title:  MPI-并行模式之对等模式
 date:   2023-01-28 15:30:00 +0300
-tags:   ParallelProgramming
+tags: [parallel-programming]
+order: 7
 description: 高性能计算之MPI并行程序设计
 ---
 
@@ -27,7 +28,7 @@ $$f= 2 \pi^{2}e^{\pi(x+y)}(\sin\pi x \ \cos\pi y + \cos\pi x \ \sin\pi y)$$
 $$\frac{u_{i+1,j} - 2u_{i, j} + u_{i-1,j}}{h^{2}} + \frac{u_{i,j+1} - 2u_{i, j} + u_{i,j-1}}{h^{2}} = f(x_{i}, y_{j})$$  
 即     
 $$u_{i+1,j} + u_{i,j+1} - 4u_{i, j} + u_{i-1,j} + u_{i,j-1} = h^{2}f(x_{i}, y_{j})$$    
-对于一般方程$Au=b$其Jacobi迭代形式为：    
+对于一般方程$$Au=b$$其Jacobi迭代形式为：    
 $$u^{k+1} = (I-D^{-1}A)u^{k} + D^{-1}b$$       
 对于五点差分格式，其Jacobi如下:   
 $$u_{i,j}^{k+1} = \frac{1}{4}(u_{i+1,j}^{k} + u_{i,j+1}^{k} + u_{i-1,j}^{k} + u_{i,j-1}^{k} - h^{2}f(x_{i}, y_{j}))$$        

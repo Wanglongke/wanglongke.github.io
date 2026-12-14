@@ -2,13 +2,28 @@
 layout: default
 ---
 
-<div class="arhive-head">
+{% assign tag_slug = page.slug | default: page.tag %}
+{% assign tagged_posts = site.posts | where_exp: "post", "post.tags contains tag_slug" | sort: "order" %}
+
+<div class="archive-head">
   <div class="container">
-    <h1 class="archive-title">Tag: <span>{{ page.tags }}</span></h1>
+    <div class="archive-head__inner">
+      <span class="archive-head__kicker">Topic</span>
+      <h1 class="archive-title">{{ page.title | escape }}</h1>
+      {% if page.description %}
+        <p class="archive-description">{{ page.description | escape }}</p>
+      {% endif %}
+      <p class="archive-meta">{{ tagged_posts.size }} 篇文章 · <a href="{{ site.baseurl }}/#sections">全部主题</a></p>
+    </div>
   </div>
 </div>
 
-
-{% for post in page.posts %}
-  {% include article-content.html %}
-{% endfor %}
+{% if tagged_posts.size > 0 %}
+  {% for post in tagged_posts %}
+    {% include article-content.html %}
+  {% endfor %}
+{% else %}
+  <div class="container">
+    <p class="archive-empty">这个分区还没有文章，稍后再来看看。</p>
+  </div>
+{% endif %}

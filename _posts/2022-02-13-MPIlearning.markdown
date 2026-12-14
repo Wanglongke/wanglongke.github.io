@@ -2,7 +2,8 @@
 layout: post
 title:  MPI(Massage Passing Interface)学习与训练
 date:   2022-02-11 15:30:00 +0300
-tags:   ParallelProgramming
+tags: [parallel-programming]
+order: 3
 description: 高性能计算之MPI并行程序设计
 ---
 

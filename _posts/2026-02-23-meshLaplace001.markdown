@@ -2,7 +2,8 @@
 layout: post
 title:  三角网Laplace光滑算子
 date:   2026-02-23 15:30:00 +0300
-tags:   ComputerGraphics
+tags: [computer-graphics]
+order: 3
 description:  Laplace
 ---
 
@@ -18,7 +19,7 @@ $$
 \Delta(p_{i}) = \frac{1}{\sum_{p_{j}\in N(p_{i})}w_{ij}}\sum_{p_{j}\in N_{p_{i}}}w_{ij}(p_{j}-p_{i})
 $$
 
-上述为点$p_{i}$处的laplace算子，其中$N(p_{i})$表示点$p_{i}$的邻域点，通常取1环，$w_{ij}$表示边的权重。
+上述为点$$p_{i}$$处的laplace算子，其中$$N(p_{i})$$表示点$$p_{i}$$的邻域点，通常取1环，$$w_{ij}$$表示边的权重。
 
 余切权重如下：
 
@@ -26,8 +27,8 @@ $$
 w_{ij} = \frac{1}{|F_{ij}|} \sum_{f\in F_{ij}}cot(\alpha_{ij}^{f})
 $$
 
-其中$\alpha_{ij}^{f}$表示面片$f$上边$(p_{i},p_{j})$的对角的角度。     
-其中$|F_{ij}|$表示共享边$(p_{i}, p_{j})$的面片数量。     
+其中$$\alpha_{ij}^{f}$$表示面片$$f$$上边$$(p_{i},p_{j})$$的对角的角度。     
+其中$$|F_{ij}|$$表示共享边$$(p_{i}, p_{j})$$的面片数量。     
 
 ![]({{ site.baseurl }}/images/meshLaplace-001.jpg)
 

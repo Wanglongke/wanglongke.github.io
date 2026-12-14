@@ -1,14 +1,19 @@
 baseurl: "" # the subpath of your site, e.g. /blog
-url: "" # the base hostname & protocol for your site, e.g. http://example.com
-
+url: "https://wanglongke.github.io" # the base hostname & protocol for your site
+title: "Pea & Pig"
+description: "Pea & Pig 的技术博客：并行计算、图形学、几何与 C++。"
 
 # Build settings
 markdown: kramdown
+kramdown:
+  # Protect $$...$$ from Markdown emphasis/line-break processing and let
+  # MathJax handle the raw TeX (arrays contain "&" and "\\").
+  math_engine: mathjax
 permalink: pretty
 plugins:
   - jekyll-paginate
   - jekyll-sitemap
-  - jekyll/tagging
+  - jekyll-feed
 
 paginate: 5
 paginate_path: "/page/:num"
@@ -24,11 +29,6 @@ defaults:
 include:
   - _pages
 
-
-# Tags
-tag_page_dir:         tag
-tag_page_layout:      tag_page
-tag_permalink_style:  pretty
 
 sass:
   sass_dir: _sass

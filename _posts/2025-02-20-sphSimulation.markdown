@@ -2,7 +2,8 @@
 layout: post
 title:  光滑粒子仿真
 date:   2025-02-20 15:30:00 +0300
-tags:   ComputerGraphics
+tags: [computer-graphics]
+order: 1
 description:  流体仿真
 ---
 

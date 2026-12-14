@@ -1,18 +1,71 @@
-.arhive-head {
-  padding: 80px 0;
-  margin-bottom: 40px;
+.archive-head {
+  padding: 70px 0 60px;
+  margin-bottom: 50px;
+  text-align: center;
   background: #f5f5f5;
+  border-top: 1px solid $light-gray;
+
+  .archive-head__inner {
+    max-width: 760px;
+    margin: 0 auto;
+  }
+
+  .archive-head__kicker {
+    display: inline-block;
+    margin-bottom: 14px;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: $brand-color;
+  }
 
   .archive-title {
-    text-align: center;
-    font-weight: normal;
-    
-    span {
-      font-weight: 700;
+    margin: 0 0 18px;
+    font-size: 42px;
+    line-height: 1.2;
+    font-weight: 700;
+  }
+
+  .archive-description {
+    max-width: 720px;
+    margin: 0 auto 18px;
+    font-size: 16px;
+    line-height: 28px;
+    color: #6f7680;
+  }
+
+  .archive-meta {
+    font-size: 13px;
+    color: $gray;
+
+    a {
+      color: $dark;
+      border-bottom: 1px solid $light-gray;
+
+      &:hover {
+        border-color: $brand-color;
+      }
     }
   }
 
   @media only screen and (max-width: $mobile) {
-    margin-bottom: 40px;
+    padding: 45px 0 40px;
+    margin-bottom: 30px;
+
+    .archive-title {
+      font-size: 32px;
+    }
+
+    .archive-description {
+      font-size: 15px;
+      line-height: 26px;
+    }
   }
+}
+
+.archive-empty {
+  padding: 40px 0 80px;
+  text-align: center;
+  color: $gray;
 }

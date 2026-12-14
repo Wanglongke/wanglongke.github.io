@@ -2,7 +2,8 @@
 layout: post
 title:  ShaderToy--Fish
 date:   2026-02-04 15:30:00 +0300
-tags:   ComputerGraphics
+tags: [computer-graphics]
+order: 7
 description:  着色器
 ---
 

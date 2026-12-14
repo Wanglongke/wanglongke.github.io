@@ -2,7 +2,8 @@
 layout: post
 title:  CPP Template 使用技巧
 date:   2022-10-17 11:00:00 +0300
-tags:   CPP
+tags: [cpp]
+order: 1
 description: cpp学习与使用
 
 ---

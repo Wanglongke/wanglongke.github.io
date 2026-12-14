@@ -1,0 +1,9 @@
+_site/
+.jekyll-cache/
+.sass-cache/
+_preview/
+_preview_site/
+_tools/tmp/
+_tools/pylibs/
+.DS_Store
+Thumbs.db

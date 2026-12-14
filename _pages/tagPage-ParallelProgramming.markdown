@@ -1,22 +1,7 @@
 ---
-layout: page
-title:  ParallelProgramming
+layout: tag_page
+title: 并行与分布式计算
+slug: parallel-programming
 permalink: /tag/ParallelProgramming/
+description: OpenMP、AVX、MPI 与分布式图处理：从共享内存、向量化到消息传递的并行程序设计笔记。
 ---
-
-并行程序设计学习的过程。
-# [目录](#目录)
-
-1. [OpenMP](https://wanglongke.github.io/2022/01/27/openmpLearning/)  
-
-2. [MPI-001-简介](https://wanglongke.github.io/2022/02/11/MPIlearning/)  
-
-3. [MPI-002-三板斧](https://wanglongke.github.io/2022/02/11/MPIlearning001/)
-
-4. [MPI-003-数据类型](https://wanglongke.github.io/2022/02/11/MPIlearning002/)
-
-5. [MPI-004-编写安全的程序](https://wanglongke.github.io/2023/01/28/MPIlearning003/)
-
-6. [MPI-005-对等模式(Jacobi迭代)](https://wanglongke.github.io/2023/01/28/MPIlearning004/)
-
-

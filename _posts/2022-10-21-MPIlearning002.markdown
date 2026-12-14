@@ -2,7 +2,8 @@
 layout: post
 title:  MPI-基本数据类型
 date:   2022-02-11 15:30:00 +0300
-tags:   ParallelProgramming
+tags: [parallel-programming]
+order: 5
 description: 高性能计算之MPI并行程序设计
 ---
 

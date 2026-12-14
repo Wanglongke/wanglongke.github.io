@@ -14,6 +14,7 @@
         <span class="disabled">Prev Posts</span>
       {% endif %}
 
+      {% if paginator.total_pages > 1 %}
       <div class="counter-box">
         {% if paginator.page == 1 %}
           <span class="active-link">1</span>
@@ -31,6 +32,7 @@
         {% endif %}
         {% endfor %}
       </div>
+      {% endif %}
 
       {% if paginator.next_page %}
       <a class="next-link" href="{{ site.baseurl }}/page/{{ paginator.next_page }}/">Next Posts</a>
